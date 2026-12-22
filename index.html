@@ -1,112 +1,43 @@
-<!DOCTYPE html>
+﻿<!doctype html>
 <html lang="en">
-  <head>
-    <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Balloon Pop Arcade - Fast Reflex Game</title>
-    <meta
-      name="description"
-      content="Master combos, dodge bombs and spikes, and climb the leaderboard in Balloon Pop Arcade."
-    />
-    <link rel="stylesheet" href="styles.css" />
-  </head>
-  <body>
-    <div class="page-shell">
-      <header class="topbar">
-        <a class="brand" href="index.html" aria-label="Balloon Games Home">
-          <span class="logo-dot"></span>
-          <strong>Balloon Pop Arcade</strong>
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Balloon Pop Arcade | Android game</title>
+  <meta name="description" content="Pop balloons through 50 levels, beat your best in a 45-second Daily Rush or relax in Zen mode. Get Balloon Pop Arcade on Google Play.">
+  <link rel="icon" href="icon.png">
+  <link rel="stylesheet" href="home.css">
+</head>
+<body>
+  <header>
+    <a class="brand" href="./"><img src="icon.png" alt="" width="46" height="46">Balloon Pop Arcade</a>
+    <nav><a href="#modes">Game modes</a><a href="privacy-policy.html">Privacy</a></nav>
+  </header>
+  <main>
+    <section class="hero">
+      <div>
+        <h1>Ready, set,<br><span>POP!</span></h1>
+        <p>Tap rising balloons, dodge bombs and chain quick pops for a higher score. Catch a lightning bolt to pop up to three more balloons at once.</p>
+        <a class="play" id="download" href="https://play.google.com/store/apps/details?id=com.nexumbyte.balloongames">
+          <svg width="26" height="30" viewBox="0 0 26 30" aria-hidden="true"><path fill="currentColor" d="M2 1Q0 0 0 4V26Q0 30 4 28L24 17Q28 15 24 13Z"/></svg>
+          Get it on Google Play
         </a>
-        <nav class="nav-links" aria-label="Main navigation">
-          <a class="nav-link active" href="index.html">Home</a>
-          <a class="nav-link" href="privacy-policy.html">Privacy Policy</a>
-        </nav>
-      </header>
-
-      <main>
-        <section class="hero reveal">
-          <p class="kicker">Arcade Challenge</p>
-          <h1>Tap fast. Survive hazards. Build huge combos.</h1>
-          <p>
-            Balloon Pop Arcade is a high-energy reflex game built for quick sessions and
-            endless "one more run" moments. Pop rising balloons, avoid bombs, dodge ceiling
-            spikes, and chase your next personal best.
-          </p>
-          <div class="cta-row">
-            <a class="button primary" href="#download">Get The Game</a>
-            <a class="button secondary" href="privacy-policy.html">Privacy Policy</a>
-          </div>
-          <div class="badge-row reveal">
-            <span class="badge">60-second runs</span>
-            <span class="badge">Lives system</span>
-            <span class="badge">Combo scoring</span>
-            <span class="badge">Rewarded lifeline</span>
-          </div>
-        </section>
-
-        <section class="section-grid promo-cards">
-          <article class="card reveal">
-            <h3>Skill-Based Gameplay</h3>
-            <p>
-              Normal balloons build score, gold balloons spike points, and combos multiply your
-              momentum when you stay accurate.
-            </p>
-          </article>
-          <article class="card reveal">
-            <h3>Hazards That Fight Back</h3>
-            <p>
-              Bomb taps cost lives and moving spikes punish mistakes. Every second adds pressure,
-              so reaction time matters.
-            </p>
-          </article>
-          <article class="card reveal">
-            <h3>Power-Ups And Recovery</h3>
-            <p>
-              Shield, Freeze, and Fever balloons shift the pace. One rewarded lifeline per run can
-              bring you back into the action.
-            </p>
-          </article>
-        </section>
-
-        <section class="timeline reveal" aria-label="Gameplay loop">
-          <h2>Why Players Keep Returning</h2>
-          <div class="timeline-grid">
-            <div>
-              <strong>Start in seconds</strong>
-              <p>Jump straight into portrait gameplay with clean one-touch controls.</p>
-            </div>
-            <div>
-              <strong>Progress every run</strong>
-              <p>High score, pops, games played, and stars are saved locally on-device.</p>
-            </div>
-            <div>
-              <strong>Earn achievements</strong>
-              <p>Unlock milestones like First Pop, Balloon Hunter, and Star Collector.</p>
-            </div>
-            <div>
-              <strong>Play your style</strong>
-              <p>In-game settings let players toggle sound and haptic feedback.</p>
-            </div>
-          </div>
-        </section>
-
-        <section class="download reveal" id="download">
-          <h2>Ready to Pop?</h2>
-          <p>
-            Add your Play Store link below and launch your campaign with a page that matches the
-            real game experience.
-          </p>
-          <a class="button primary" href="https://play.google.com/store/apps/details?id=com.nexumbyte.balloongames" aria-label="Download Balloon Pop Arcade">
-            Download on Android
-          </a>
-        </section>
-      </main>
-
-      <footer class="footer">
-        <p>&copy; 2026 Balloon Games. Balloon Pop Arcade.</p>
-      </footer>
-    </div>
-
-    <script src="script.js"></script>
-  </body>
+        <small>Free on Android · Contains ads</small>
+      </div>
+      <div class="screens">
+        <img src="arcade-game.png" alt="Rising balloons and a gold star bonus in Level 1">
+        <img src="arcade-home.png" alt="Balloon Pop Arcade home screen with the fox pilot and three play modes">
+      </div>
+    </section>
+    <section id="modes">
+      <h2>Pick your pace</h2>
+      <div class="grid">
+        <article><h3>Adventure</h3><p>Explore five skies across 50 levels. Save all three hearts to earn three stars.</p></article>
+        <article><h3>Daily Rush</h3><p>How high can you score in 45 seconds? Replay today’s challenge to beat your best.</p></article>
+        <article><h3>Zen</h3><p>Take a breather. Pop as many balloons as you like without a timer or penalties.</p></article>
+      </div>
+    </section>
+  </main>
+  <footer>© 2026 Balloon Games <a href="privacy-policy.html">Privacy policy</a></footer>
+</body>
 </html>

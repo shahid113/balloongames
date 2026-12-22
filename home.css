@@ -1,0 +1,40 @@
+﻿@font-face{font-family:Lilita;src:url("LilitaOne.ttf");font-display:swap}
+*{box-sizing:border-box}
+body{margin:0;color:#192655;font:17px/1.55 system-ui,sans-serif;background:linear-gradient(#a4e3ff,#e6faff 62%,#fffaf0)}
+header,main,footer{width:min(1110px,90%);margin:auto}
+header,footer,nav,.brand,.play{display:flex;align-items:center;justify-content:space-between;gap:1rem}
+header,footer{padding:24px 0}
+nav{gap:32px}
+a{color:inherit;font-weight:700;text-decoration:none}
+a:hover{text-decoration:underline}
+.brand,img{border-radius:12px}
+.brand,h1,h2,h3,.play{font:normal 26px/1.05 Lilita,system-ui,sans-serif;margin:0}
+.hero{display:grid;grid-template-columns:1fr 1fr;align-items:center;padding:40px 0 70px;gap:3%}
+h1{font-size:clamp(52px,7.7vw,98px);letter-spacing:-.025em}
+h1 span{display:inline-block;font-size:1.65em;color:#ffda34;paint-order:stroke fill;-webkit-text-stroke:.07em #192655;text-shadow:0 .065em #192655;transform:rotate(-5deg)}
+.hero p{max-width:440px;font-size:clamp(17px,1.55vw,21px);margin:26px 0}
+.play{display:inline-flex;background:linear-gradient(#affb54,#55e147);border:4px solid white;border-radius:24px;padding:17px 26px;box-shadow:0 6px #15804d,0 14px 24px #205da530;font-size:clamp(19px,2vw,26px)}
+.play:hover{transform:translateY(-2px);text-decoration:none}
+small{display:block;margin-top:22px}
+.screens{position:relative;aspect-ratio:1/1.06;background:radial-gradient(circle,#fff 0%,#fff9 62%,transparent 62.3%)}
+.screens img{width:46%;position:absolute;border:6px solid #192655;border-radius:14%/7%;box-shadow:0 18px 30px #11357c38;transform:rotate(10deg);right:7%;top:6%}
+.screens img+img{left:9%;top:0;transform:rotate(-8deg)}
+h2{text-align:center;font-size:clamp(36px,4vw,54px)}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:22px;margin:32px 0 54px}
+article{padding:26px;background:white;border-radius:24px;box-shadow:0 6px #19265510;border-top:6px solid #ff5375}
+article+article{border-color:#8851f8}
+article:last-child{border-color:#17bfd5}
+article p{margin:10px 0 0}
+footer{border-top:1px solid #19265525;font-size:14px}
+@media(max-width:760px){
+  .brand{font-size:20px;gap:8px}
+  .brand img{width:36px;height:36px}
+  nav{font-size:14px}
+  nav a:first-child{display:none}
+  .hero,.grid{grid-template-columns:1fr;gap:22px}
+  .hero{text-align:center;padding:18px 0 42px}
+  .hero p{margin:18px auto}
+  .screens{width:min(100%,410px);margin:12px auto}
+  .screens img{border-width:4px}
+  .play{padding:14px 17px}
+}
